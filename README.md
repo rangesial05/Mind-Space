@@ -1,4 +1,4 @@
-# 🌿 MindSpace — Deployment Guide
+# 🌿 MindSpace 
 
 A teen mental health companion app with 4 AI friends (Astha, Varun, Rahul, Soumi).
 
